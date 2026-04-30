@@ -1,0 +1,116 @@
+/* Privacy Policy Page Styles */
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #4b5563;
+  --accent: #0a8f55;
+  --border: #e2e8f0;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Bricolage Grotesque", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  min-height: 100vh;
+}
+
+.legal-header {
+  text-align: center;
+  background: linear-gradient(120deg, #085b2c 0%, #0b8f55 100%);
+  color: #fff;
+  padding: 2rem 1rem;
+  margin: 0;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.legal-header h1 {
+  font-size: clamp(1.8rem, 4.5vw, 2.6rem);
+  margin-bottom: 0.2rem;
+  letter-spacing: 0.3px;
+}
+
+.legal-header p {
+  margin: 0;
+  color: #e9f7ef;
+  font-size: 0.95rem;
+}
+
+.back-home-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 20px;
+  background: var(--green);
+  color: #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.back-home-btn:hover {
+  background: #004d00;
+  transform: translateY(-2px);
+}
+
+.legal-container {
+  width: min(900px, 92%);
+  margin: 2rem auto 3rem;
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: 1.4rem 1.4rem 1.6rem;
+  box-shadow: 0 10px 30px rgba(16, 24, 40, 0.08);
+}
+
+.legal-container section {
+  margin-bottom: 1rem;
+}
+
+.legal-container h2 {
+  color: #095f3c;
+  margin-top: 1.4rem;
+  margin-bottom: 0.45rem;
+  font-size: clamp(1.15rem, 3vw, 1.5rem);
+}
+
+.legal-container p,
+.legal-container li {
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.legal-container ul {
+  margin-left: 1.25rem;
+  padding-left: 0.25rem;
+  color: var(--text);
+}
+
+.legal-container ul li {
+  margin-bottom: 0.25rem;
+}
+
+.contact {
+  margin-top: 0.5rem;
+  background: #f2f8f3;
+  border-left: 4px solid #0a8f55;
+  padding: 0.8rem 0.9rem;
+  border-radius: 8px;
+}
+
+.contact a {
+  color: #065a3c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .legal-header { padding: 1.3rem 0.9rem; }
+  .legal-container { padding: 1rem; margin-top: 1rem; }
+  .legal-container h2 { margin-top: 1rem; }
+}
